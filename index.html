@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Construction Attachments – PTFE Couplings & Components | Hemsun Machines</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO META -->
+  <meta name="description" content="Hemsun Machines provides high-quality PTFE couplings, PTFE components, and construction attachments for aerospace, industrial, and heavy equipment applications." />
+  <meta name="keywords" content="PTFE couplings, PTFE components, construction attachments, excavator attachments, motor grader attachments, PTFE seals, PTFE aerospace applications, Hemsun Machines" />
+
+  <style>
+    /* ===== RESET ===== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #111827;
+      background: #ffffff;
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* ===== LAYOUT HELPERS ===== */
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ===== NAVBAR ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.98);
+      color: #f9fafb;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 4px rgba(15, 23, 42, 0.25);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.7rem 1.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+    }
+
+    .logo span:first-child {
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+      background: #facc15;
+      color: #111827;
+      font-size: 0.7rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.85rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.25rem;
+      width: 0;
+      height: 2px;
+      background: #f59e0b;
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+    }
+
+    .nav-search {
+      display: flex;
+      align-items: center;
+      background: #020617;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+    }
+
+    .nav-search input {
+      border: none;
+      outline: none;
+      padding: 0.35rem 0.65rem;
+      background: transparent;
+      color: #e5e7eb;
+      font-size: 0.75rem;
+      width: 130px;
+    }
+
+    .nav-search button {
+      border: none;
+      padding: 0.35rem 0.6rem;
+      cursor: pointer;
+      background: #f59e0b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .nav-login {
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid #f59e0b;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: #111827;
+      color: #f9fafb;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+      gap: 2rem;
+      align-items: center;
+      padding: 3.5rem 1.5rem 4rem;
+    }
+
+    .hero-copy {
+      max-width: 520px;
+      animation: fadeUp 0.9s ease forwards;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e5e7eb;
+      opacity: 0.8;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.1;
+      text-transform: uppercase;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-title span {
+      color: #f59e0b;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: #e5e7eb;
+      opacity: 0.9;
+      margin-bottom: 1.7rem;
+    }
+
+    .hero-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Small pre-uploaded images under hero text */
+    .hero-thumbs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .hero-thumb-slot {
+      width: 80px;
+      height: 80px;
+      border-radius: 16px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      background: radial-gradient(circle at 30% 10%, rgba(249, 250, 251, 0.08), rgba(15, 23, 42, 0.95));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+
+    .hero-thumb-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .btn-primary {
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 0.75rem 1.6rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: #f59e0b;
+      color: #111827;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-link {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      cursor: pointer;
+      opacity: 0.85;
+    }
+
+    .hero-link span:last-child {
+      display: inline-block;
+      transform: translateX(0);
+      transition: transform 0.18s ease;
+    }
+
+    .hero-link:hover span:last-child {
+      transform: translateX(4px);
+    }
+
+    /* Right: HERO IMAGE AREA */
+    .hero-media-wrapper {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1000px;
+    }
+
+    .floating-hero {
+      animation: floatHero 6s ease-in-out infinite;
+    }
+
+    @keyframes floatHero {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+
+    .hero-media {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      transform-origin: center center;
+      transform: scale(1);
+      transition: box-shadow 0.3s ease;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      background: radial-gradient(circle at top, #1f2937 0%, #020617 65%);
+    }
+
+    /* Neon frame around machine image */
+    .hero-image-frame {
+      position: relative;
+      margin: 18px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid rgba(168, 85, 247, 0.9);
+      box-shadow:
+        0 0 14px rgba(168, 85, 247, 0.9),
+        0 0 30px rgba(59, 130, 246, 0.7),
+        0 0 50px rgba(249, 115, 22, 0.7);
+      animation: neonPulse 3s ease-in-out infinite;
+      background: radial-gradient(circle at 20% 0%, rgba(129, 140, 248, 0.4), rgba(15, 23, 42, 1));
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @keyframes neonPulse {
+      0% {
+        box-shadow:
+          0 0 10px rgba(168, 85, 247, 0.7),
+          0 0 20px rgba(59, 130, 246, 0.6),
+          0 0 32px rgba(249, 115, 22, 0.5);
+      }
+      50% {
+        box-shadow:
+          0 0 16px rgba(168, 85, 247, 1),
+          0 0 32px rgba(59, 130, 246, 0.9),
+          0 0 60px rgba(249, 115, 22, 0.9);
+      }
+      100% {
+        box-shadow:
+          0 0 10px rgba(168, 85, 247, 0.7),
+          0 0 20px rgba(59, 130, 246, 0.6),
+          0 0 32px rgba(249, 115, 22, 0.5);
+      }
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55) 0%,
+        rgba(0, 0, 0, 0.15) 45%,
+        transparent 85%
+      );
+      pointer-events: none;
+    }
+
+    .hero-image-placeholder {
+      width: 100%;
+      height: 0;
+      padding-bottom: 55%; /* keeps height for scroll scale effect */
+      position: relative;
+    }
+
+    .hero-diagonal {
+      position: absolute;
+      right: -10%;
+      bottom: 12%;
+      width: 60%;
+      height: 5px;
+      background: #f59e0b;
+      transform: rotate(-12deg);
+      z-index: 2;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== PRODUCTS SECTION ===== */
+    .products {
+      padding: 3.5rem 0 4rem;
+      background: #f9fafb;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Purple floating bubbles behind cards */
+    .bubble {
+      position: absolute;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, rgba(196, 181, 253, 0.9), rgba(79, 70, 229, 0.15));
+      opacity: 0.7;
+      z-index: 0;
+      filter: blur(0);
+      animation: floatBubble 9s ease-in-out infinite alternate;
+    }
+
+    .bubble-1 {
+      width: 260px;
+      height: 260px;
+      top: -60px;
+      left: -80px;
+      animation-delay: 0s;
+    }
+
+    .bubble-2 {
+      width: 220px;
+      height: 220px;
+      top: 45%;
+      right: -60px;
+      animation-delay: 1.5s;
+    }
+
+    .bubble-3 {
+      width: 280px;
+      height: 280px;
+      bottom: -90px;
+      left: 35%;
+      animation-delay: 3s;
+    }
+
+    @keyframes floatBubble {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.45;
+      }
+      33% {
+        transform: translate3d(25px, -35px, 0) scale(1.08);
+        opacity: 0.7;
+      }
+      66% {
+        transform: translate3d(-15px, -15px, 0) scale(0.98);
+        opacity: 0.55;
+      }
+      100% {
+        transform: translate3d(20px, 20px, 0) scale(1.03);
+        opacity: 0.6;
+      }
+    }
+
+    .products .container {
+      position: relative;
+      z-index: 1; /* cards & text stay above bubbles */
+    }
+
+    .products-header {
+      text-align: center;
+      margin-bottom: 2.2rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .products-header.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .products-header h2 {
+      font-size: 1.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.4rem;
+    }
+
+    .products-header p {
+      font-size: 0.9rem;
+      color: #4b5563;
+    }
+
+    .product-grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .product-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 6px;
+      background: #111827;
+      color: #f9fafb;
+      cursor: pointer;
+      transform-origin: center;
+      transform: translateY(20px);
+      opacity: 0;
+      transition:
+        transform 0.4s ease,
+        box-shadow 0.25s ease,
+        opacity 0.4s ease;
+    }
+
+    .product-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .product-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.1), rgba(0,0,0,0.9));
+      z-index: 1;
+    }
+
+    .product-card:nth-child(2) {
+      background: #0f172a;
+    }
+
+    .product-card:nth-child(3) {
+      background: #f59e0b;
+      color: #111827;
+    }
+
+    .product-card:nth-child(3)::before {
+      background: linear-gradient(180deg, rgba(0,0,0,0.1), rgba(0,0,0,0.4));
+    }
+
+    .product-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      filter: grayscale(1);
+      opacity: 0.7;
+      transition: transform 0.4s ease, filter 0.4s ease, opacity 0.4s ease;
+    }
+
+    .product-card:nth-child(3) .product-bg {
+      filter: grayscale(0.2);
+      opacity: 0.9;
+    }
+
+    .product-content {
+      position: relative;
+      z-index: 2;
+      padding: 1.3rem 1.3rem 1.4rem;
+    }
+
+    .product-label {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.65);
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 0.7rem;
+      opacity: 0.9;
+    }
+
+    .product-card:nth-child(3) .product-label {
+      background: rgba(17, 24, 39, 0.92);
+      color: #f9fafb;
+    }
+
+    .product-title {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.7rem;
+    }
+
+    .product-list {
+      list-style: none;
+      font-size: 0.82rem;
+      font-weight: 750;
+      opacity: 0.9;
+    }
+
+    .product-list li + li {
+      margin-top: 0.25rem;
+    }
+
+    .product-cta {
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .product-cta span:last-child {
+      transition: transform 0.18s ease;
+      display: inline-block;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.35);
+    }
+
+    .product-card:hover .product-bg {
+      transform: scale(1.08);
+      filter: grayscale(0);
+      opacity: 1;
+    }
+
+    .product-card:hover .product-cta span:last-child {
+      transform: translateX(3px);
+    }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      background: #020617;
+      color: #9ca3af;
+      padding: 1.5rem 1.5rem 2rem;
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-media-wrapper {
+        order: -1;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-inner {
+        padding-top: 2.5rem;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .bubble-1 {
+        top: -90px;
+        left: -100px;
+      }
+
+      .bubble-2 {
+        top: 60%;
+        right: -80px;
+      }
+
+      .bubble-3 {
+        bottom: -120px;
+        left: 20%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-actions {
+        display: none;
+      }
+
+      .hero-inner {
+        padding: 2.3rem 1.1rem 3rem;
+      }
+
+      .product-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-thumbs {
+        gap: 0.5rem;
+      }
+
+      .hero-thumb-slot {
+        width: 70px;
+        height: 70px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!--  NAV -->
+  <header class="site-header">
+    <div class="nav-bar">
+      <div class="logo">
+        <span>HS</span>
+        <span>HEMSUN MACHINES</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Products</a>
+        <a href="#">Dealers</a>
+        <a href="#">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Site search..." aria-label="Search Hemsun Machines site" />
+          <button aria-label="Search">🔍</button>
+        </div>
+        <button class="nav-login">Dealer Login</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <!-- LEFT TEXT -->
+      <div class="hero-copy">
+        <div class="hero-kicker">High Quality Equipments</div>
+        <h1 class="hero-title">
+          Attach <span>quality</span><br />
+          to your project
+        </h1>
+        <p class="hero-subtitle">
+          PTFE (Polytetrafluoroethylene) has earned a vital place in the aerospace and construction industries because it delivers
+          exceptional performance in conditions where most materials fail. From PTFE couplings to precision sealing components,
+          Hemsun Machines helps you build safer, longer-lasting equipment for demanding environments.
+        </p>
+
+        <div class="hero-btn-row">
+          <button class="btn-primary">Products</button>
+          <button class="hero-link">
+            <span>Discover Products</span>
+            <span>➜</span>
+          </button>
+        </div>
+
+        <!-- Small pre-uploaded images -->
+        <div class="hero-thumbs">
+          <div class="hero-thumb-slot">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2024/6/424651253/SY/RP/NF/20985068/cast-nylon-bushing-500x500.jpg" alt="PTFE rings product 1" />
+          </div>
+          <div class="hero-thumb-slot">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9dr6XDg0FLmVxnlF6VBVCDYqa7EoLOOzHw&s" alt="PTFE rings product 2" />
+          </div>
+          <div class="hero-thumb-slot">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2021/9/WW/FF/ZD/13431792/ptfe-products-500x500-500x500.jpg" alt="PTFE rings product 3" />
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE with floating animation -->
+      <div class="hero-media-wrapper">
+        <div class="floating-hero">
+          <div class="hero-media" id="heroMedia">
+            <div class="hero-image-placeholder">
+              <div class="hero-image-frame">
+                <img src="https://img.4imz.com/media/UB6W5T3H/upload/automatic-ptfe-molding-machine-suppliers-in-navsari-1673268951.webp"
+                     alt="Hemsun PTFE Compression Moulding Machine" />
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <!-- Floating purple bubbles -->
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+
+    <div class="container">
+      <header class="products-header" id="productsHeader">
+        <h2>Discover our range of quality products</h2>
+        <p>Attachments and PTFE components built for demanding projects and industrial requirements.</p>
+      </header>
+
+      <div class="product-grid">
+        <!-- CARD 1 -->
+        <article class="product-card">
+          <div class="product-bg"
+               style="background-image:url('https://www.hihoson.com/uploadfile/202307/484cc0e2d8662d4.jpg');"
+               aria-hidden="true"></div>
+          <div class="product-content">
+            <span class="product-label">Couplings</span>
+            <h3 class="product-title">For House Needs</h3>
+            <ul class="product-list">
+              <li>Rippers, rakes & blades</li>
+              <li>Heavy-duty for long life</li>
+              <li>Wear-resistant performance</li>
+            </ul>
+            <div class="product-cta">
+              <span>View range</span>
+              <span>➜</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="product-card">
+          <div class="product-bg"
+               style="background-image:url('https://www.hihoson.com/uploadfile/202304/cc1594377de122e.jpg');"
+               aria-hidden="true"></div>
+          <div class="product-content">
+            <span class="product-label">Fine Grading</span>
+            <h3 class="product-title">Motor Grader</h3>
+            <ul class="product-list">
+              <li>Moldboard upgrades</li>
+              <li>Ripper attachments</li>
+              <li>Precision grading design</li>
+            </ul>
+            <div class="product-cta">
+              <span>View range</span>
+              <span>➜</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="product-card">
+          <div class="product-bg"
+               style="background-image:url('https://ptfedf.com/wp-content/uploads/2022/05/PTFE-bellows-2.jpg');"
+               aria-hidden="true"></div>
+          <div class="product-content">
+            <span class="product-label">PTFE Components</span>
+            <h3 class="product-title">PTFE Couplings</h3>
+
+            <ul class="product-list">
+              <li>High-temperature resistant coupling elements</li>
+              <li>Ultra-low friction sealing interfaces</li>
+              <li>Chemical-resistant PTFE inserts & rings</li>
+            </ul>
+
+            <div class="product-cta">
+              <span>View range</span>
+              <span>➜</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    © 2025 Bedrock Attachments. All rights reserved.
+  </footer>
+
+  <script>
+    // ===== HERO IMAGE SCALE ON SCROLL =====
+    (function () {
+      var heroMedia = document.getElementById("heroMedia");
+      if (!heroMedia) return;
+
+      var ticking = false;
+
+      function onScroll() {
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            var scrollY = window.scrollY || window.pageYOffset;
+            var maxScroll = 400; // adjust effect range
+            var t = Math.min(Math.max(scrollY / maxScroll, 0), 1); // clamp 0-1
+
+            var scale = 1 + t * 0.18;
+            var translateY = t * -12;
+            heroMedia.style.transform =
+              "translateY(" + translateY + "px) scale(" + scale + ")";
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+
+      window.addEventListener("scroll", onScroll);
+    })();
+
+    // ===== FADE-IN ON SCROLL (PRODUCTS) =====
+    (function () {
+      var header = document.getElementById("productsHeader");
+      var cards = document.querySelectorAll(".product-card");
+
+      if (!("IntersectionObserver" in window)) {
+        header && header.classList.add("visible");
+        cards.forEach(function (card) { card.classList.add("visible"); });
+        return;
+      }
+
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              if (entry.target === header) {
+                header.classList.add("visible");
+              } else {
+                entry.target.classList.add("visible");
+              }
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+
+      header && observer.observe(header);
+      cards.forEach(function (card) { observer.observe(card); });
+    })();
+  </script>
+</body>
+</html>
